@@ -2,6 +2,8 @@
 
 手搓大模型架构图。用 draw.io（`.drawio`）逐层拆解主流模型的内部结构，把 Transformer 变体从论文里的公式，落成一张张能看清楚数据流、维度变化的图。
 
+![Qwen3 Decoder 架构图](qwen3/Qwen3_Decoder.drawio.png)
+
 ## 目录结构
 
 ```
